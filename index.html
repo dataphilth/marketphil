@@ -3,824 +3,243 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Philip Alexander — marketphil.com</title>
-<meta name="description" content="Philip Alexander — hospitality operator turned self-taught builder. Markets and sports analytics software, plus a decade running fine-dining floors.">
+<title>Philip Alexander — Data Analytics &amp; Operations Leader | Denver</title>
+<meta name="description" content="Philip Alexander — Data Analytics &amp; Operations Leader in Denver. A decade running restaurant P&amp;Ls, two years building and operating production data systems. Creator of dataphil.com.">
+<meta name="author" content="Philip Alexander">
+<meta property="og:title" content="Philip Alexander — Data Analytics &amp; Operations Leader">
+<meta property="og:description" content="A decade running restaurant P&amp;Ls, two years building production data systems. Denver, CO.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://marketphil.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23111'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'>P</text></svg>">
 <style>
-:root {
-  --bg: #f7f5ef;
-  --bg-soft: #efece3;
-  --paper: #fdfcf8;
-  --ink: #15181c;
-  --ink-soft: #383d44;
-  --ink-dim: #6b7280;
-  --ink-muted: #9aa1ab;
-  --rule: #d8d3c4;
-  --rule-soft: #e6e1d3;
-  --accent: #0e5b59;
-  --accent-soft: #d6ece9;
-  --warn: #b3691c;
-  --serif: "Iowan Old Style", "Charter", "Source Serif Pro", "Cambria", Georgia, serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, sans-serif;
-  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "IBM Plex Mono", Menlo, Consolas, monospace;
-}
-* { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
-a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s; }
-a:hover { border-bottom-color: var(--accent); }
-.wrap { max-width: 920px; margin: 0 auto; padding: 56px 32px 96px; }
-.nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 64px; padding-bottom: 18px; border-bottom: 1px solid var(--rule-soft); }
-.brand { font-family: var(--mono); font-size: 13px; color: var(--ink); }
-.brand .prompt { color: var(--accent); margin-right: 6px; }
-.brand .cursor { display: inline-block; width: 7px; height: 14px; background: var(--accent); margin-left: 4px; transform: translateY(2px); animation: blink 1.1s steps(2, start) infinite; }
-@keyframes blink { to { visibility: hidden; } }
-.nav ul { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; font-family: var(--mono); font-size: 13px; }
-.nav ul a { color: var(--ink-soft); border: none; }
-.nav ul a:hover { color: var(--accent); border: none; }
-.hero h1 { font-family: var(--serif); font-size: 56px; line-height: 1.04; letter-spacing: -0.015em; margin: 0 0 8px; font-weight: 600; }
-.hero .role { font-family: var(--mono); font-size: 13px; color: var(--ink-dim); text-transform: uppercase; letter-spacing: 0.16em; margin-bottom: 28px; }
-.hero .role .pipe { color: var(--rule); margin: 0 8px; }
-.hero .lead { font-family: var(--serif); font-size: 22px; line-height: 1.45; color: var(--ink-soft); max-width: 680px; margin: 0 0 24px; font-weight: 400; }
-.hero .lead em { font-style: italic; color: var(--accent); }
-.hero .meta { font-family: var(--mono); font-size: 13px; color: var(--ink-dim); display: flex; gap: 16px; flex-wrap: wrap; margin-top: 4px; }
-.hero .meta span::before { content: "▸ "; color: var(--accent); margin-right: 4px; font-size: 10px; }
-.section { margin-top: 80px; }
-.section-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 24px; display: flex; align-items: center; gap: 14px; }
-.section-label::before { content: "//"; color: var(--accent); font-weight: 700; }
-.section-label::after { content: ""; flex: 1; height: 1px; background: var(--rule-soft); }
-.about p { font-family: var(--serif); font-size: 18px; line-height: 1.65; color: var(--ink); margin: 0 0 14px; max-width: 720px; }
-.about p.sub { color: var(--ink-soft); font-size: 17px; }
-.project { background: var(--paper); border: 1px solid var(--rule-soft); border-radius: 6px; padding: 28px 32px; margin-bottom: 18px; transition: border-color 0.2s; }
-.project:hover { border-color: var(--rule); }
-.project header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
-.project h3 { font-family: var(--serif); font-size: 28px; font-weight: 600; margin: 0; }
-.project .status { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 4px 9px; border-radius: 3px; }
-.project .status.wip { color: var(--warn); background: #f5e4cf; }
-.project .tagline { font-family: var(--serif); font-style: italic; color: var(--ink-soft); font-size: 16px; margin: 0 0 18px; }
-.project p { color: var(--ink); margin: 0 0 12px; font-size: 15.5px; line-height: 1.6; }
-.project ul { margin: 0 0 16px; padding-left: 0; list-style: none; }
-.project ul li { padding-left: 18px; position: relative; margin-bottom: 8px; font-size: 15px; line-height: 1.55; }
-.project ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); }
-.project ul li strong { color: var(--ink); font-weight: 600; }
-.project .stack { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--rule); }
-.project .stack span { font-family: var(--mono); font-size: 11px; color: var(--ink-soft); background: var(--bg-soft); border: 1px solid var(--rule-soft); padding: 3px 8px; border-radius: 3px; }
-.project .links { display: flex; gap: 20px; margin-top: 14px; font-family: var(--mono); font-size: 13px; }
-.project .cta { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 12.5px; background: var(--accent); color: #fff; padding: 9px 16px; border-radius: 4px; margin: 4px 0 18px; transition: all 0.15s; letter-spacing: 0.04em; border-bottom: none; font-weight: 600; }
-.project .cta:hover { background: #0a4a48; border-bottom-color: transparent; transform: translateY(-1px); }
-.project .cta::after { content: " →"; }
-.architecture .surfaces { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--rule-soft); }
-.architecture .surfaces .surface-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; font-family: var(--mono); font-size: 13px; color: var(--ink-soft); }
-.architecture .surfaces .surface-row:last-child { margin-bottom: 0; }
-.architecture .surfaces .branch { color: var(--accent); user-select: none; min-width: 22px; }
-.architecture .surfaces .layer { background: var(--paper); border: 1px solid var(--rule-soft); padding: 2px 8px; border-radius: 3px; }
-.architecture .surfaces .meta { font-size: 11px; color: var(--ink-muted); letter-spacing: 0.04em; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--bg-soft); border: 1px solid var(--rule-soft); border-radius: 4px; margin: 14px 0 18px; }
-.stats .stat { padding: 14px 16px; border-right: 1px solid var(--rule-soft); }
-.stats .stat:last-child { border-right: none; }
-.stats .stat .v { font-family: var(--mono); font-size: 19px; color: var(--accent); font-weight: 600; }
-.stats .stat .l { font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-dim); margin-top: 2px; font-family: var(--mono); }
-@media (max-width: 600px) { .stats { grid-template-columns: repeat(2, 1fr); } .stats .stat { border-bottom: 1px solid var(--rule-soft); } .stats .stat:nth-child(odd) { border-right: 1px solid var(--rule-soft); } .stats .stat:nth-child(even) { border-right: none; } .stats .stat:nth-last-child(-n+2) { border-bottom: none; } }
-.xp { display: grid; grid-template-columns: 200px 1fr; gap: 0 28px; margin-bottom: 32px; }
-.xp .when { font-family: var(--mono); font-size: 13px; color: var(--ink-dim); line-height: 1.5; padding-top: 5px; }
-.xp .when .yrs { color: var(--ink-soft); }
-.xp .when .loc { display: block; font-size: 12px; color: var(--ink-muted); margin-top: 4px; }
-.xp .what h4 { font-family: var(--serif); font-size: 21px; font-weight: 600; margin: 0 0 2px; }
-.xp .what .co { color: var(--ink-soft); font-size: 15px; margin-bottom: 6px; }
-.xp .what .co .ft { font-family: var(--mono); font-size: 11px; color: var(--ink-muted); margin-left: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
-.xp .what .desc { color: var(--ink-soft); font-size: 15px; margin: 0; line-height: 1.55; max-width: 600px; }
-.xp .what .role-tags { font-family: var(--mono); font-size: 12px; color: var(--ink-dim); letter-spacing: 0.06em; margin: 4px 0 10px; padding-bottom: 8px; border-bottom: 1px dashed var(--rule-soft); }
-.xp .what .desc + .desc { margin-top: 10px; }
-.xp .what .desc em { font-style: italic; color: var(--accent); }
-.xp-group { margin-bottom: 28px; }
-.xp-group .group-head { display: grid; grid-template-columns: 200px 1fr; gap: 0 28px; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--rule-soft); }
-.xp-group .group-head .when { font-family: var(--mono); font-size: 13px; color: var(--ink-dim); padding-top: 3px; }
-.xp-group .group-head .what h4 { font-family: var(--serif); font-size: 22px; font-weight: 600; margin: 0 0 2px; }
-.xp-group .group-head .what .summary { font-size: 14px; color: var(--ink-dim); font-family: var(--mono); }
-.xp-group .role { display: grid; grid-template-columns: 200px 1fr; gap: 0 28px; margin-bottom: 14px; }
-.xp-group .role .when { font-family: var(--mono); font-size: 12.5px; color: var(--ink-dim); padding-top: 3px; }
-.xp-group .role .what h5 { font-family: var(--serif); font-size: 17px; font-weight: 600; margin: 0 0 2px; }
-.xp-group .role .what .desc { font-size: 14.5px; color: var(--ink-soft); margin: 0; line-height: 1.5; max-width: 600px; }
-@media (max-width: 700px) { .xp, .xp-group .group-head, .xp-group .role { grid-template-columns: 1fr; gap: 4px; } .xp .when, .xp-group .group-head .when, .xp-group .role .when { padding-top: 0; margin-bottom: 4px; } }
-.skills-grid { display: grid; grid-template-columns: 160px 1fr; gap: 0 24px; font-size: 15px; margin: 0; }
-.skills-grid dt { font-family: var(--mono); font-size: 12px; color: var(--accent); padding: 13px 0 13px; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; border-top: 1px solid var(--rule-soft); display: flex; align-items: center; gap: 8px; }
-.skills-grid dt::before { content: "▸"; color: var(--accent); font-size: 9px; opacity: 0.7; }
-.skills-grid dd { margin: 0; padding: 13px 0; border-top: 1px solid var(--rule-soft); display: flex; flex-wrap: wrap; gap: 5px; }
-.skills-grid dd span { font-family: var(--mono); font-size: 12px; color: var(--ink-soft); background: var(--bg-soft); border: 1px solid var(--rule-soft); padding: 3px 10px; border-radius: 3px; line-height: 1.55; transition: all 0.15s; }
-.skills-grid dd span:hover { color: var(--accent); border-color: var(--accent-soft); background: var(--paper); }
-@media (max-width: 600px) { .skills-grid { grid-template-columns: 1fr; gap: 0; } .skills-grid dt { border-top: 1px solid var(--rule-soft); padding: 14px 0 6px; } .skills-grid dd { border-top: none; padding: 0 0 14px; } }
-.contact { background: var(--paper); border: 1px solid var(--rule-soft); border-radius: 6px; padding: 28px 32px; }
-.contact h3 { font-family: var(--serif); font-size: 24px; margin: 0 0 6px; font-weight: 600; }
-.contact p { color: var(--ink-soft); margin: 0 0 16px; font-size: 16px; }
-.contact .links { font-family: var(--mono); font-size: 14px; display: flex; flex-wrap: wrap; gap: 22px; }
-footer { margin-top: 88px; padding-top: 22px; border-top: 1px solid var(--rule-soft); font-family: var(--mono); font-size: 12px; color: var(--ink-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-.todo { border-left: 2px solid var(--warn); padding: 6px 12px; color: var(--warn); font-family: var(--mono); font-size: 12.5px; background: rgba(179, 105, 28, 0.06); margin: 14px 0; border-radius: 0 3px 3px 0; line-height: 1.5; }
-.todo::before { content: "// TODO "; font-weight: 700; margin-right: 4px; }
-.mockup { margin: 0 0 18px; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: #fbfaf5; box-shadow: 0 1px 0 rgba(0,0,0,0.02); }
-.mockup .frame-bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; background: var(--bg-soft); border-bottom: 1px solid var(--rule-soft); }
-.mockup .frame-bar .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--rule); }
-.mockup .frame-bar .url { font-family: var(--mono); font-size: 11px; color: var(--ink-muted); margin-left: 12px; flex: 1; text-align: center; }
-.mockup svg { display: block; width: 100%; height: auto; }
-.mockup .caption { font-family: var(--mono); font-size: 11px; color: var(--ink-muted); padding: 8px 12px; border-top: 1px solid var(--rule-soft); background: var(--bg-soft); letter-spacing: 0.04em; }
-.architecture { background: var(--bg-soft); border-left: 2px solid var(--accent); padding: 14px 18px; margin: 16px 0 18px; border-radius: 0 4px 4px 0; }
-.architecture h4 { font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; font-weight: 700; }
-.architecture .pipeline { font-family: var(--mono); font-size: 13px; color: var(--ink-soft); line-height: 1.7; }
-.architecture .pipeline span.arrow { color: var(--accent); margin: 0 6px; }
-.architecture .pipeline span.layer { background: var(--paper); border: 1px solid var(--rule-soft); padding: 2px 8px; border-radius: 3px; }
-.side-project { background: var(--paper); border: 1px solid var(--rule-soft); border-radius: 6px; padding: 22px 26px; margin-top: 18px; display: grid; grid-template-columns: 1fr; gap: 6px; }
-.side-project .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.side-project h3 { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 0; }
-.side-project .pill { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); }
-.side-project p { font-size: 14.5px; color: var(--ink-soft); margin: 0; line-height: 1.55; max-width: 640px; }
-.side-project p em { font-style: italic; color: var(--accent); }
+  :root{
+    --bg:#fbfaf8; --surface:#ffffff; --ink:#15130f; --muted:#615c54;
+    --line:#e3ded6; --accent:#8a3324; --accent-soft:#f3ece9;
+    --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+    --maxw:760px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#111010; --surface:#191817; --ink:#f2efe9; --muted:#a19a8f;
+      --line:#2e2c29; --accent:#e0866f; --accent-soft:#251d1a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:var(--sans); font-size:16.5px; line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--accent) 35%, transparent)}
+  a:hover{border-bottom-color:var(--accent)}
 
-/* -------- Interactive batter card -------- */
-.batter-tabs { display: flex; gap: 4px; padding: 8px 12px; background: var(--bg-soft); border-bottom: 1px solid var(--rule-soft); flex-wrap: wrap; }
-.batter-tabs button { font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; background: transparent; border: 1px solid transparent; color: var(--ink-soft); padding: 4px 10px; border-radius: 3px; cursor: pointer; transition: all 0.15s; }
-.batter-tabs button:hover { background: var(--paper); color: var(--ink); }
-.batter-tabs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-.batter-tabs .label { font-family: var(--mono); font-size: 10px; color: var(--ink-muted); letter-spacing: 0.12em; padding: 6px 6px 4px; align-self: center; }
-.bcard svg .radar-shape { transition: d 0.4s ease, points 0.4s ease; }
-.bcard svg text.dyn { transition: opacity 0.15s; }
+  /* ---------- header ---------- */
+  header{padding:52px 0 30px}
+  h1{
+    font-family:var(--serif); font-weight:400; letter-spacing:-.02em;
+    font-size:clamp(2.35rem,8vw,3.35rem); line-height:1.05; margin:0 0 10px;
+  }
+  .tagline{
+    font-size:clamp(1.02rem,3.4vw,1.16rem); color:var(--ink); font-weight:600;
+    margin:0 0 4px; letter-spacing:-.01em;
+  }
+  .place{color:var(--muted); font-size:.95rem; margin:0}
+  .contact{
+    display:flex; flex-wrap:wrap; gap:8px; margin-top:20px;
+  }
+  .contact a{
+    border:1px solid var(--line); border-radius:999px; padding:7px 15px;
+    font-size:.9rem; color:var(--ink); background:var(--surface);
+    display:inline-flex; align-items:center; gap:7px; white-space:nowrap;
+  }
+  .contact a:hover{border-color:var(--accent); color:var(--accent)}
+  .contact a.primary{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+  .contact a.primary:hover{opacity:.87; color:var(--bg)}
 
-/* -------- Terminal -------- */
-.term-hint { position: fixed; bottom: 14px; right: 14px; font-family: var(--mono); font-size: 11px; color: var(--ink-muted); background: var(--paper); border: 1px solid var(--rule-soft); padding: 6px 10px; border-radius: 4px; cursor: pointer; user-select: none; z-index: 50; transition: all 0.15s; opacity: 0.85; }
-.term-hint:hover { color: var(--accent); border-color: var(--accent); opacity: 1; }
-.term-hint kbd { font-family: var(--mono); background: var(--bg-soft); border: 1px solid var(--rule); border-radius: 2px; padding: 1px 5px; margin: 0 2px; font-size: 10px; }
-.term { position: fixed; bottom: 0; left: 0; right: 0; background: #0e1418; color: #c8d3d8; font-family: var(--mono); font-size: 13px; line-height: 1.55; max-height: 0; overflow: hidden; transition: max-height 0.25s ease; z-index: 100; box-shadow: 0 -4px 24px rgba(0,0,0,0.18); }
-.term.open { max-height: 340px; }
-.term .bar { display: flex; align-items: center; padding: 8px 14px; background: #16202a; border-bottom: 1px solid #1f2a35; }
-.term .bar .ttl { color: #6ee7a4; font-size: 11px; letter-spacing: 0.08em; }
-.term .bar .ttl::before { content: "● "; color: #ef5b5b; margin-right: 4px; }
-.term .bar .close { margin-left: auto; color: #6b7785; cursor: pointer; padding: 0 8px; user-select: none; }
-.term .bar .close:hover { color: #ef5b5b; }
-.term .body { padding: 14px 18px; height: 280px; overflow-y: auto; }
-.term .body .line { white-space: pre-wrap; margin-bottom: 2px; }
-.term .body .prompt { color: #6ee7a4; }
-.term .body .cmd { color: #fff; }
-.term .body .resp { color: #c8d3d8; }
-.term .body .resp .accent { color: #6ee7a4; }
-.term .body .resp .dim { color: #6b7785; }
-.term .body .resp .warn { color: #f5a623; }
-.term .input-row { display: flex; padding: 8px 18px 14px; background: #0e1418; }
-.term .input-row .prompt { color: #6ee7a4; margin-right: 8px; user-select: none; }
-.term .input-row input { flex: 1; background: transparent; border: none; outline: none; color: #fff; font-family: var(--mono); font-size: 13px; caret-color: #6ee7a4; }
-@media (max-width: 600px) { .term .body { height: 220px; } .term.open { max-height: 280px; } }
+  /* ---------- sections ---------- */
+  section{padding:30px 0; border-top:1px solid var(--line)}
+  h2{
+    font-family:var(--sans); font-size:.76rem; font-weight:700;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--muted);
+    margin:0 0 18px;
+  }
+  .lede{font-size:1.06rem; margin:0 0 16px}
+  .lede:last-child{margin-bottom:0}
 
-@media (max-width: 600px) { .wrap { padding: 36px 22px 64px; } .hero h1 { font-size: 40px; } .hero .lead { font-size: 18px; } .nav { margin-bottom: 40px; } .section { margin-top: 56px; } .project { padding: 22px; } }
+  /* ---------- project cards ---------- */
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:12px;
+    padding:20px; margin-bottom:14px;
+  }
+  .card:last-child{margin-bottom:0}
+  .card-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; margin-bottom:6px}
+  .card-head h3{
+    font-family:var(--serif); font-weight:400; font-size:1.3rem; margin:0; letter-spacing:-.01em;
+  }
+  .card-head h3 a{border-bottom:1px solid color-mix(in srgb, var(--accent) 45%, transparent)}
+  .badge{
+    font-family:var(--mono); font-size:.68rem; letter-spacing:.04em; text-transform:uppercase;
+    background:var(--accent-soft); color:var(--accent); padding:3px 9px; border-radius:999px;
+    white-space:nowrap;
+  }
+  .card p{margin:0 0 12px; font-size:.97rem}
+  .stack{
+    font-family:var(--mono); font-size:.76rem; color:var(--muted);
+    line-height:1.6; margin:0; word-spacing:.05em;
+  }
+
+  /* ---------- experience ---------- */
+  .job{margin-bottom:26px}
+  .job:last-child{margin-bottom:0}
+  .job-head{margin-bottom:5px}
+  .job-title{font-weight:700; font-size:1.02rem; display:block; letter-spacing:-.005em}
+  .job-meta{color:var(--muted); font-size:.89rem; display:block; margin-top:1px}
+  .job p{margin:6px 0 0; font-size:.96rem}
+  ul.compact{margin:20px 0 0; padding-left:1.1em}
+  ul.compact li{margin-bottom:7px; font-size:.95rem}
+  ul.compact li:last-child{margin-bottom:0}
+
+  /* ---------- skills ---------- */
+  .skills dl{margin:0; display:grid; grid-template-columns:1fr; gap:14px}
+  @media(min-width:560px){.skills dl{grid-template-columns:118px 1fr; gap:10px 18px; align-items:baseline}}
+  .skills dt{
+    font-family:var(--mono); font-size:.7rem; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--muted); font-weight:400;
+  }
+  .skills dd{margin:4px 0 0; font-size:.94rem; line-height:1.55}
+  @media(min-width:560px){.skills dd{margin:0}}
+
+  /* ---------- footer ---------- */
+  footer{
+    padding:28px 0 56px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:.87rem;
+  }
+  footer .cta{color:var(--ink); font-size:1rem; margin:0 0 12px}
+
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--ink:#000;--muted:#444;--line:#ccc;--accent:#000}
+    body{font-size:10.5pt} .contact a.primary{background:#fff;color:#000}
+    section{break-inside:avoid} .card{break-inside:avoid}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<nav class="nav">
-  <div class="brand"><span class="prompt">~/</span>marketphil<span class="cursor"></span></div>
-  <ul>
-    <li><a href="#work">work</a></li>
-    <li><a href="#experience">experience</a></li>
-    <li><a href="#contact">contact</a></li>
+<header>
+  <h1>Philip Alexander</h1>
+  <p class="tagline">Data Analytics &amp; Operations Leader</p>
+  <p class="place">Denver, Colorado · open to Denver-area and remote</p>
+  <nav class="contact">
+    <a class="primary" href="https://dataphil.com" target="_blank" rel="noopener">dataphil.com&nbsp;↗</a>
+    <a href="Philip_Alexander_Resume.pdf">Résumé (PDF)</a>
+    <a href="mailto:phil@dataphil.com">phil@dataphil.com</a>
+    <a href="tel:+17203606988">720-360-6988</a>
+    <a href="https://www.linkedin.com/in/philip-alexander-89ab2297/" target="_blank" rel="noopener">LinkedIn&nbsp;↗</a>
+  </nav>
+</header>
+
+<section>
+  <h2>In short</h2>
+  <p class="lede">I spent a decade running restaurants — full P&amp;L, hiring, the floor at peak on a Saturday night — then spent two years teaching myself to build the analytical systems I always wanted to run one with.</p>
+  <p class="lede">Since 2024 I have designed, shipped, and operated two production data systems end to end, alone: data engineering, ML modeling, full-stack development, deployment. My mechanical engineering degree is where the habit started — take an ill-defined problem, find the constraint that actually binds, build the system around it, own what happens next.</p>
+  <p class="lede">Most people have the floor or the model. The combination is the point: I know what an operational decision costs, and I can build the thing that informs it.</p>
+</section>
+
+<section>
+  <h2>What I've built</h2>
+
+  <div class="card">
+    <div class="card-head">
+      <h3><a href="https://dataphil.com" target="_blank" rel="noopener">dataphil.com&nbsp;↗</a></h3>
+      <span class="badge">Live</span>
+    </div>
+    <p><strong>A markets-intelligence dashboard I designed, built, and operate end to end.</strong> Two-scheduler architecture: market data refreshes every 30 minutes, a morning brief auto-generates at 07:00 ET on weekdays, and an AI pipeline transcribes and summarizes financial-news segments. One-click Quick Refresh fetches data, regenerates the brief, and reloads the UI in about five seconds — built because the manual version cost me an hour a day.</p>
+    <p class="stack">Python · Flask · SQLite · OpenAI API · Render · APScheduler · vanilla JS</p>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h3>MLB Predictive Engine</h3>
+      <span class="badge">Shadow mode</span>
+    </div>
+    <p><strong>Calibrated prediction models for MLB, on a 21-table SQLite warehouse built from 7.8M Statcast pitches across 11 seasons.</strong> A LightGBM per-plate-appearance classifier with isotonic calibration drives hitter outcome projections; a vectorized game simulator — 175× faster than the naive version — produces per-game distributions, with game totals falling out of the same simulation at zero extra cost. It runs itself on a scheduled pipeline that stays idempotent through machine sleep and scheduler failures. Held in shadow mode pending calibration evidence: I don't ship a model that hasn't earned it.</p>
+    <p class="stack">Python · SQLite · Parquet · LightGBM · isotonic calibration · pybaseball / Statcast</p>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Founder — Full-Stack Developer &amp; Data Engineer</span>
+      <span class="job-meta">Dataphil · Self-employed &nbsp;·&nbsp; May 2024 – Present &nbsp;·&nbsp; Denver, CO</span>
+    </div>
+    <p>Founded and built dataphil.com — designing, shipping, and operating production data systems end to end: data engineering, ML modeling, full-stack development, deployment. Both systems above exist because a manual process was costing me time, and the fix was automation rather than more hours. Shipped an MLB game-center dashboard to a podcast partner as a production tool — the first product with a real user who wasn't me. Alongside the build: full-time discretionary US equities trading on my own capital, investing since 2019, with written risk limits and position sizing. The discipline half of the job, and it shows in how I ship software.</p>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Operations Manager → Co-General Manager</span>
+      <span class="job-meta">The Patio at Sloan's &nbsp;·&nbsp; Aug 2022 – May 2024 &nbsp;·&nbsp; Denver, CO</span>
+    </div>
+    <p>A ground-up business build. I joined the opening team, returned as Operations Manager in 2022, and was promoted to Co-General Manager as the restaurant reached profitability within three years of opening — driven by the operational changes my counterpart and I implemented. Our operating model became the template the ownership group used to acquire and scale other restaurants.</p>
+    <p>I co-owned every lever of a from-scratch operation: product mix and menu, pricing, happy-hour strategy, expansion calls like weekend breakfast, service flow, hiring and training — full P&amp;L, vendor relationships, and brand voice, the ownership stack a corporate parent would normally split across five departments. The closest thing to entrepreneurship without the equity: I helped form the business, shape it, and leave it running.</p>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">General Manager</span>
+      <span class="job-meta">Ruth's Chris Steak House &nbsp;·&nbsp; Jul 2019 – Jul 2020 &nbsp;·&nbsp; Reno, NV</span>
+    </div>
+    <p>Full P&amp;L ownership of a $3M+ annual-revenue fine-dining steakhouse with a 40+ person team, on a turnaround mandate in a market I had to learn from scratch — the steakhouse inside Silver Legacy Resort Casino, the largest casino property in Reno, for what was then the largest publicly-traded fine-dining steakhouse chain in the US.</p>
+    <p>I took the location's aggregate online review scores from bottom-five in the company to above company average in one year — a guest-experience turnaround, not a marketing one — and cut labor cost while holding fine-dining service standards.</p>
+    <p>I shut the restaurant down when COVID closed the property, then reopened it under protocols stricter than any standalone restaurant faced: inside a casino, gaming-property health and compliance standards stack on top of state and county orders, and I rebuilt service flow, staffing, and training around them. We were one of the only restaurants cleared to reopen with the casino floor, which meant absorbing the property's dining demand and running at full capacity inside those guidelines.</p>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <span class="job-title">Beverage Manager</span>
+      <span class="job-meta">Ruth's Chris Steak House &nbsp;·&nbsp; Feb 2018 – Jul 2019 &nbsp;·&nbsp; Denver, CO</span>
+    </div>
+    <p>Owned the beverage program end to end — wine list curation, cocktail menu, inventory and cost controls, supplier relationships, bar-staff training and certification. Curating a list is a taste question and a margin question at the same time. When the long-tenured GM left to help open the Denver Tech location, I stepped into running the restaurant in every functional way — schedule, floor, P&amp;L reviews — until the formal promotion to GM in Reno followed.</p>
+  </div>
+
+  <ul class="compact">
+    <li><strong>Supervisor — Opening Team</strong>, The Patio at Sloan's (Nov 2020 – Jul 2022) — built the operation from day one; formalized into the salaried Operations Manager promotion.</li>
+    <li><strong>Lunch Expeditor</strong>, Guard and Grace (Feb 2017 – Feb 2018) — high-volume lunch service at the highest-rated steakhouse in downtown Denver, concurrent with evening shifts at Ruth's Chris.</li>
+    <li><strong>Server / Server Trainer</strong>, Ruth's Chris Denver (Jan 2014 – Feb 2018) — nearly every FOH position the restaurant offered; ran the expo line on the highest-pressure nights.</li>
   </ul>
-</nav>
-
-<section class="hero">
-  <h1>Philip Alexander.</h1>
-  <div class="role"><span>operator</span><span class="pipe">/</span><span>trader</span><span class="pipe">/</span><span>engineer</span></div>
-  <p class="lead">Mechanical engineering degree, applied operationally. The engineering toolkit ran restaurants — from the largest fine-dining steakhouse chain in the country to opening a neighborhood bar and grill in Denver from scratch and turning it profitable. Trading and investing since 2019. Now developing <em>analytic tools and dashboards</em> — recent projects in markets and sports, below.</p>
-  <div class="meta">
-    <span>denver, colorado</span>
-    <span>open to on-site &amp; hybrid</span>
-    <span>currently shipping <a href="#work" style="color:inherit;border-bottom-color:currentColor;">dataphil</a></span>
-  </div>
 </section>
 
-<section class="section" id="about">
-  <div class="section-label">about</div>
-  <div class="about">
-    <p>Operator with engineering bones. A decade in restaurants gave me the operational skills and experience of running a brick and mortar business — what running anything actually feels like, across both corporate scale and independent ground-up.</p>
-    <p>At Ruth's Chris (the largest fine-dining steakhouse chain in the country) I worked nearly every front-of-house position, then ran the beverage program in downtown Denver and took over as general manager in Reno — full P&amp;L, hiring, vendor relationships, and the constant balance between corporate brand standards and a regional market. Came back to Denver and joined the Patio at Sloans as an original opening FOH staff member and left in 2024 as Co-GM to pursue my own work and trade equities full-time (see below).</p>
-    <p class="sub">Today, I'm looking to join a team where I can combine my customer-facing operations leadership with my technical background and natural curiosity — most malleable on the technical side, which means I can offer unique value in an ever-changing technical landscape. Same operating model the whole way: <em>find the edge, build the system around it, ship it, own the outcome.</em></p>
-  </div>
-</section>
-
-<section class="section" id="work">
-  <div class="section-label">selected work</div>
-
-  <article class="project">
-    <header><h3>dataphil</h3><span class="status wip">live · in development</span></header>
-    <p class="tagline">A daily markets intelligence dashboard. AI-narrated US tape and global setup, refreshed throughout the day.</p>
-    <a class="cta" href="https://dataphil.com/" target="_blank" rel="noopener">launch the live dashboard</a>
-
-    <div class="mockup" aria-label="dataphil dashboard preview">
-      <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">marketphil.com / dashboard</span></div>
-      <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mockup of the dataphil dashboard">
-        <!-- background -->
-        <rect width="600" height="320" fill="#fbfaf5"/>
-        <!-- top ticker strip -->
-        <rect x="0" y="0" width="600" height="26" fill="#0e5b59"/>
-        <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#d6ece9">
-          <text x="14" y="17">SPY 521.34</text><text x="78" y="17" fill="#a6e3c1">+0.42%</text>
-          <text x="128" y="17">QQQ 448.10</text><text x="190" y="17" fill="#a6e3c1">+0.61%</text>
-          <text x="240" y="17">DXY 104.2</text><text x="298" y="17" fill="#f5b8b8">−0.18%</text>
-          <text x="348" y="17">VIX 13.7</text><text x="400" y="17" fill="#f5b8b8">−2.3%</text>
-          <text x="450" y="17">10Y 4.31</text><text x="506" y="17" fill="#a6e3c1">+1bp</text>
-        </g>
-        <!-- tab bar -->
-        <g font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#383d44">
-          <rect x="14" y="38" width="62" height="22" rx="3" fill="#0e5b59"/>
-          <text x="45" y="53" text-anchor="middle" fill="#fff">Digest</text>
-          <text x="100" y="53">Global</text><text x="148" y="53">Intelligence</text><text x="220" y="53">Watchlist</text>
-        </g>
-        <!-- Today's Read card -->
-        <rect x="14" y="76" width="380" height="226" rx="4" fill="#ffffff" stroke="#e6e1d3"/>
-        <text x="28" y="100" font-family="Iowan Old Style, Charter, Georgia, serif" font-size="18" fill="#15181c" font-weight="600">☀️ Today's Read</text>
-        <text x="28" y="116" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280" letter-spacing="1.5">US TAPE · AM MODE</text>
-        <!-- AM/PM toggle -->
-        <g font-family="ui-monospace, Menlo, monospace" font-size="9.5">
-          <rect x="320" y="92" width="60" height="18" rx="2" fill="#efece3" stroke="#d8d3c4"/>
-          <rect x="322" y="94" width="26" height="14" rx="1" fill="#0e5b59"/>
-          <text x="335" y="104" text-anchor="middle" fill="#fff">AM</text>
-          <text x="365" y="104" text-anchor="middle" fill="#6b7280">PM</text>
-        </g>
-        <!-- body text rows -->
-        <g fill="#383d44">
-          <rect x="28" y="128" width="350" height="6" rx="2"/>
-          <rect x="28" y="142" width="320" height="6" rx="2" opacity="0.85"/>
-          <rect x="28" y="156" width="340" height="6" rx="2" opacity="0.85"/>
-          <rect x="28" y="170" width="280" height="6" rx="2" opacity="0.7"/>
-        </g>
-        <text x="28" y="200" font-family="Iowan Old Style, Charter, Georgia, serif" font-size="11" font-style="italic" fill="#0e5b59">› theme: Fed pivot bid, mega-cap rotation</text>
-        <!-- ticker chips -->
-        <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#0e5b59">
-          <rect x="28" y="218" width="44" height="18" rx="3" fill="#d6ece9"/><text x="50" y="231" text-anchor="middle">NVDA</text>
-          <rect x="78" y="218" width="40" height="18" rx="3" fill="#d6ece9"/><text x="98" y="231" text-anchor="middle">AAPL</text>
-          <rect x="124" y="218" width="40" height="18" rx="3" fill="#d6ece9"/><text x="144" y="231" text-anchor="middle">XLF</text>
-          <rect x="170" y="218" width="40" height="18" rx="3" fill="#d6ece9"/><text x="190" y="231" text-anchor="middle">TLT</text>
-        </g>
-        <!-- mini sparkline -->
-        <polyline points="28,278 60,272 92,265 124,268 156,260 188,254 220,258 252,250 284,244 316,238 348,232" fill="none" stroke="#0e5b59" stroke-width="1.5"/>
-        <text x="28" y="294" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280">SPX · last 5 sessions</text>
-        <!-- right column: Quick Refresh + Watchlist -->
-        <rect x="406" y="76" width="180" height="226" rx="4" fill="#ffffff" stroke="#e6e1d3"/>
-        <!-- Quick button -->
-        <rect x="418" y="90" width="156" height="30" rx="4" fill="#0e5b59"/>
-        <text x="496" y="110" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#fff" font-weight="600">⚡ Quick Refresh</text>
-        <text x="418" y="142" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280" letter-spacing="1.5">WATCHLIST</text>
-        <!-- watchlist rows -->
-        <g font-family="ui-monospace, Menlo, monospace" font-size="10">
-          <text x="418" y="162" fill="#15181c">NVDA</text><text x="572" y="162" text-anchor="end" fill="#0e5b59">+1.84%</text>
-          <line x1="418" y1="170" x2="574" y2="170" stroke="#e6e1d3"/>
-          <text x="418" y="184" fill="#15181c">AAPL</text><text x="572" y="184" text-anchor="end" fill="#0e5b59">+0.67%</text>
-          <line x1="418" y1="192" x2="574" y2="192" stroke="#e6e1d3"/>
-          <text x="418" y="206" fill="#15181c">META</text><text x="572" y="206" text-anchor="end" fill="#b3691c">−0.31%</text>
-          <line x1="418" y1="214" x2="574" y2="214" stroke="#e6e1d3"/>
-          <text x="418" y="228" fill="#15181c">TLT</text><text x="572" y="228" text-anchor="end" fill="#0e5b59">+0.54%</text>
-          <line x1="418" y1="236" x2="574" y2="236" stroke="#e6e1d3"/>
-          <text x="418" y="250" fill="#15181c">GLD</text><text x="572" y="250" text-anchor="end" fill="#0e5b59">+0.22%</text>
-        </g>
-        <!-- scheduler footer -->
-        <text x="418" y="290" font-family="ui-monospace, Menlo, monospace" font-size="8.5" fill="#6b7280">↻ market data · every 30m</text>
-        <text x="418" y="300" font-family="ui-monospace, Menlo, monospace" font-size="8.5" fill="#6b7280">↻ brief · 07:00 ET weekdays</text>
-      </svg>
-      <div class="caption">preview · launch the dashboard to see it live</div>
-    </div>
-
-    <p>dataphil pulls market data, news, and macro context, then produces two distinct daily reads: a <strong>Today's Read</strong> focused on the US tape (Fed, yields, mega-caps, sectors) and a <strong>Morning Read</strong> focused on the global setup (geopolitics, oil, cross-asset risk premium). The dashboard is built around the workflow I actually use as a trader — quick context in the morning, synthesis at the close, and one button to refresh everything in the middle.</p>
-    <ul>
-      <li><strong>Two-mode digest</strong> — Auto/AM/PM toggle. AM mode pulls the Setup brief, PM mode shows the day's wrap with theme and ticker chips.</li>
-      <li><strong>Quick Refresh</strong> — a ~5-second lightweight fetch that updates market data, regenerates the brief, and reloads the UI in a single click.</li>
-      <li><strong>Two schedulers</strong> — market data refreshes every 30 min during US market hours; the morning brief auto-generates at 07:00 ET on weekdays.</li>
-      <li><strong>Demo gating</strong> — a DEMO_MODE flag separates the local dev environment from the live deploy so AI calls don't run in public.</li>
-    </ul>
-    <div class="stack"><span>Python</span><span>Flask</span><span>OpenAI API</span><span>SQLite</span><span>HTML/JS</span><span>Render</span><span>APScheduler</span></div>
-  </article>
-
-  <article class="project">
-    <header><h3>MLB Predictive Model</h3><span class="status wip">v2 · feature warehouse complete</span></header>
-    <p class="tagline">A baseball-truthful matchup engine, built from 11 seasons of Statcast data.</p>
-    <p>V2 is a ground-up rebuild of an MLB prop and matchup model. The foundation is a 21-table SQLite warehouse populated from 7.8M Statcast pitches, validated against published reality — Luis Arráez surfaces as the lowest-K hitter, Aaron Judge's xwOBA-vs-LHP comes back at .449, Stanton's exit velocity holds its expected #1 ranking. If the data layer doesn't agree with baseball, no downstream model can.</p>
-
-    <div class="stats">
-      <div class="stat"><div class="v">7.8M</div><div class="l">Statcast pitches</div></div>
-      <div class="stat"><div class="v">872K</div><div class="l">pitcher-stuff rows</div></div>
-      <div class="stat"><div class="v">6.4M</div><div class="l">hitter-quality rows</div></div>
-      <div class="stat"><div class="v">11</div><div class="l">seasons</div></div>
-    </div>
-
-    <div class="architecture">
-      <h4>Pipeline</h4>
-      <div class="pipeline">
-        <span class="layer">Statcast (pybaseball)</span><span class="arrow">→</span><span class="layer">Parquet · 16 GB partitioned</span><span class="arrow">→</span><span class="layer">SQLite · 21 tables</span><span class="arrow">→</span><span class="layer">feature builders</span>
-      </div>
-      <div class="surfaces">
-        <div class="surface-row"><span class="branch">├→</span><span class="layer">matchup matrix</span><span class="meta">v2 · in development</span></div>
-        <div class="surface-row"><span class="branch">└→</span><span class="layer">game-center dash</span><span class="meta">shipped · podcast partner</span></div>
-      </div>
-    </div>
-
-    <p>The feature warehouse is built around two as-of tables that solve baseball's hardest data problem — knowing what a player looked like <em>at the time of a given matchup</em>, not just career-to-date. <strong>pitcher_stuff_asof</strong> and <strong>hitter_quality_asof</strong> each store metrics across four rolling windows (7-day, 30-day, season, career) with three vs-hand splits, so any downstream model can ask "what did Aaron Judge look like vs. LHP in the last 30 days as of June 14, 2024" and get the right answer instantly.</p>
-
-    <p>On top of the warehouse sits a matchup matrix designed to <em>tell a story, not assign a grade</em>. Each batter card shows three things side-by-side: a five-axis radar (Contact / Power / Eye / Discipline / OPS), raw H2H stats with deviation bars vs. the batter's season baseline, and a recent-form thermometer flagging "ON FIRE," "ICE COLD," "HEATING UP," or "SLUMPING." A contact-first leadoff hitter and a power-first cleanup hitter look completely different at a glance — the way they should.</p>
-
-    <div class="mockup" aria-label="MLB batter card preview">
-      <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">matchup matrix · interactive batter card</span></div>
-      <div class="batter-tabs" role="tablist" aria-label="Pick a batter">
-        <span class="label">BATTER:</span>
-        <button class="active" data-player="judge" type="button">Judge</button>
-        <button data-player="arraez" type="button">Arráez</button>
-        <button data-player="trout" type="button">Trout</button>
-        <button data-player="acuna" type="button">Acuña</button>
-      </div>
-      <svg class="bcard" id="bcSvg" viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg">
-        <rect width="600" height="280" fill="#fbfaf5"/>
-        <rect x="14" y="14" width="572" height="252" rx="6" fill="#ffffff" stroke="#0e5b59" stroke-width="1.5"/>
-        <text id="bcName" x="28" y="42" font-family="Iowan Old Style, Charter, Georgia, serif" font-size="18" font-weight="600" fill="#15181c">Aaron Judge</text>
-        <text id="bcMatchup" x="28" y="58" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6b7280">vs. LHP starter · NYY @ BOS</text>
-        <g id="bcBadges" font-family="ui-monospace, Menlo, monospace" font-size="9" font-weight="700"></g>
-        <g transform="translate(110, 160)">
-          <g stroke="#e6e1d3" fill="none" stroke-width="0.8">
-            <polygon points="0,-70 66.6,-21.6 41.2,56.6 -41.2,56.6 -66.6,-21.6"/>
-            <polygon points="0,-52.5 50,-16.2 30.9,42.5 -30.9,42.5 -50,-16.2"/>
-            <polygon points="0,-35 33.3,-10.8 20.6,28.3 -20.6,28.3 -33.3,-10.8"/>
-            <polygon points="0,-17.5 16.6,-5.4 10.3,14.2 -10.3,14.2 -16.6,-5.4"/>
-          </g>
-          <g stroke="#e6e1d3" stroke-width="0.8">
-            <line x1="0" y1="0" x2="0" y2="-70"/>
-            <line x1="0" y1="0" x2="66.6" y2="-21.6"/>
-            <line x1="0" y1="0" x2="41.2" y2="56.6"/>
-            <line x1="0" y1="0" x2="-41.2" y2="56.6"/>
-            <line x1="0" y1="0" x2="-66.6" y2="-21.6"/>
-          </g>
-          <polygon id="bcRadar" class="radar-shape" points="0,-43.4 63.27,-20.52 37.9,52.07 -32.14,44.15 -36.63,-11.88" fill="#0e5b59" fill-opacity="0.18" stroke="#0e5b59" stroke-width="1.6"/>
-          <g font-family="ui-monospace, Menlo, monospace" font-size="8.5" fill="#383d44">
-            <text x="0" y="-78" text-anchor="middle">CONTACT</text>
-            <text x="78" y="-22" text-anchor="start">POWER</text>
-            <text x="44" y="68" text-anchor="middle">OPS</text>
-            <text x="-44" y="68" text-anchor="middle">EYE</text>
-            <text x="-78" y="-22" text-anchor="end">DISC</text>
-          </g>
-        </g>
-        <g transform="translate(240, 88)">
-          <text id="bcMatchupLabel" x="0" y="0" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280" letter-spacing="1.5">CAREER vs. LHP STARTER</text>
-          <g font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#15181c">
-            <text id="bcAvg" x="0" y="20">AVG .312</text>
-            <text id="bcOps" x="80" y="20">OPS .985</text>
-            <text id="bcHr" x="0" y="38">HR 4</text>
-            <text id="bcAb" x="80" y="38">AB 41</text>
-            <text id="bcK" x="140" y="38">K% 18.2</text>
-          </g>
-          <text x="0" y="62" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280" letter-spacing="1.5">EDGE vs. SEASON</text>
-          <g font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#383d44">
-            <text x="0" y="80">AVG</text>
-            <line x1="80" y1="76" x2="80" y2="84" stroke="#9aa1ab"/>
-            <rect id="bcDevAvg" x="80" y="76" width="42" height="6" fill="#0e5b59"/>
-            <text x="0" y="98">OPS</text>
-            <line x1="80" y1="94" x2="80" y2="102" stroke="#9aa1ab"/>
-            <rect id="bcDevOps" x="80" y="94" width="58" height="6" fill="#0e5b59"/>
-            <text x="0" y="116">HR%</text>
-            <line x1="80" y1="112" x2="80" y2="120" stroke="#9aa1ab"/>
-            <rect id="bcDevHr" x="80" y="112" width="36" height="6" fill="#0e5b59"/>
-            <text x="0" y="134">K-edge</text>
-            <line x1="80" y1="130" x2="80" y2="138" stroke="#9aa1ab"/>
-            <rect id="bcDevK" x="80" y="130" width="24" height="6" fill="#0e5b59"/>
-          </g>
-        </g>
-        <g transform="translate(440, 88)">
-          <text x="0" y="0" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280" letter-spacing="1.5">RECENT FORM</text>
-          <text x="0" y="22" font-family="Iowan Old Style, Charter, Georgia, serif" font-size="14" font-weight="600" fill="#15181c">Last 7</text>
-          <text id="bcLast7" x="0" y="40" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#0e5b59" font-weight="600">.348</text>
-          <text id="bcArrow" x="60" y="40" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#0e5b59">▲</text>
-          <text x="0" y="68" font-family="Iowan Old Style, Charter, Georgia, serif" font-size="14" font-weight="600" fill="#15181c">Last 30</text>
-          <text id="bcLast30" x="0" y="86" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#383d44" font-weight="600">.296</text>
-          <rect x="0" y="108" width="120" height="8" rx="2" fill="#efece3"/>
-          <rect id="bcHeatBar" x="0" y="108" width="98" height="8" rx="2" fill="#0e5b59"/>
-          <text x="0" y="132" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6b7280">cold</text>
-          <text id="bcHeatLabel" x="120" y="132" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#b3691c">heating up</text>
-        </g>
-      </svg>
-      <div class="caption">interactive demo · stats illustrative until v2 model ships</div>
-    </div>
-
-    <p>Validation is built into the data layer itself: spot-check scripts surface the lowest-K hitters (Arráez, Kwan, Simmons), the highest xwOBA-vs-LHP names (Judge, Cruz, Goldschmidt, J.D. Martinez), and the top exit-velocity hitters (Stanton at #1) — all matching published reality. Next sub-models inherit this foundation: hitter prop projections, pitcher strikeout lines, full-game outcome probabilities.</p>
-
-    <p><strong>Adjacent build:</strong> shipped a game-center dashboard to a podcast partner as a free production tool — the first product I shipped to a real user. The build pattern (warehouse → derived dashboard surface) is the same one v2's matchup matrix sits on top of.</p>
-
-    <div class="stack"><span>Python</span><span>SQLite</span><span>Parquet</span><span>pybaseball</span><span>SVG</span><span>Statcast</span></div>
-  </article>
-
-</section>
-
-<section class="section" id="experience">
-  <div class="section-label">experience</div>
-
-  <div class="xp">
-    <div class="when"><div class="yrs">May 2024 – present</div><div class="loc">~2 yrs · Denver, CO</div></div>
-    <div class="what">
-      <h4>Independent Operator</h4>
-      <div class="co">Self-directed practice <span class="ft">full-time</span></div>
-      <div class="role-tags">Equities Trading · Software Building · dataphil</div>
-      <p class="desc">Two years of deliberate, self-directed work at the intersection of capital markets and software. Traded US equities full-time and taught myself to code in parallel — bringing the operator's instincts I built in hospitality to systems I designed myself, not just systems I ran.</p>
-      <p class="desc">Trading provides daily contact with live markets, real risk, and the discipline of running a P&amp;L of my own. Building turns that contact into artifacts — most notably <a href="#work">dataphil</a> (a daily markets intelligence dashboard) and an <a href="#work">MLB predictive engine</a> grounded in 11 seasons of Statcast data. Stack: Python, SQL, Flask, Render, OpenAI API.</p>
-      <p class="desc">The through-line back to a decade of restaurant leadership: <em>self-starter, self-directed, generates own alpha.</em> Find the edge, build the system around it, own the outcome. Every meaningful role I've held has worked this way — the artifacts have just gotten more technical.</p>
-    </div>
-  </div>
-
-  <div class="xp">
-    <div class="when"><div class="yrs">Aug 2022 – May 2024</div><div class="loc">1 yr 10 mos · Denver, CO</div></div>
-    <div class="what">
-      <h4>Operations Manager → Co-General Manager</h4>
-      <div class="co">The Patio at Sloans <span class="ft">full-time · promoted</span></div>
-      <p class="desc">Returned formally as Operations Manager in 2022, then promoted to Co-General Manager during the period the Patio turned profitable in under three years from opening — a milestone driven directly by the operational changes and leadership my counterpart and I implemented.</p>
-      <p class="desc">Operated in a deliberate split with the existing GM: I owned day-to-day operations while my counterpart focused on expansion strategy. The Patio's operating model had become the template our ownership group was using to acquire and scale other restaurants — meaning the work wasn't just running one restaurant, it was operationalizing the playbook the company would replicate.</p>
-      <p class="desc">Iterated the menu, pricing, beverage list, and service flow as the restaurant scaled — the near-ground-up build I had helped open in 2020 reaching full operational maturity. Owned every operational decision from concept refinement to staffing volatility to peak-service execution. Full P&amp;L, hiring, vendor relationships, brand voice — the full ownership stack a corporate parent would normally split across five departments.</p>
-    </div>
-  </div>
-
-  <div class="xp">
-    <div class="when"><div class="yrs">Nov 2020 – Jul 2022</div><div class="loc">~1 yr 9 mos · Denver, CO</div></div>
-    <div class="what">
-      <h4>Opening Team &amp; Key Hourly Supervisor</h4>
-      <div class="co">The Patio at Sloans <span class="ft">hourly · key role</span></div>
-      <p class="desc">Joined The Patio at Sloans during its opening after moving back from the Reno GM tenure. The title started as "server" but the role was bigger — used the floor-level position to help build the operation from day one: menu feedback, service flow, staff training, and de facto shift supervision drawing on a decade of fine-dining management.</p>
-      <p class="desc">After a brief two-month detour to GM at Linger (see below), came right back as a key hourly supervisor and continued building. Stayed in the hourly key-employee role through Jul 2022, when the position was formalized into the salaried Operations Manager promotion.</p>
-    </div>
-  </div>
-
-  <div class="xp">
-    <div class="when"><div class="yrs">Jun 2021 – Jul 2021</div><div class="loc">2 mos · Denver, CO</div></div>
-    <div class="what">
-      <h4>General Manager</h4>
-      <div class="co">Edible Beats — Linger <span class="ft">full-time</span></div>
-      <p class="desc">Selected as GM at Linger — a highly awarded, long-running Denver restaurant — as an outside hire with good experience. Two months in, the math wasn't there: scope that didn't match the comp on a massive post-COVID operation still working through protocol fallout, against a comparable seat already working back at The Patio at Sloans. Stepped out and returned to the Patio. The honest retrospective lesson: when a senior role goes to an outside hire instead of being filled internally, ask harder questions about why during the interview.</p>
-    </div>
-  </div>
-
-  <div class="xp-group">
-    <div class="group-head">
-      <div class="when"><div class="yrs">2014 – 2020</div><div class="loc">6 yrs 7 mos</div></div>
-      <div class="what"><h4>Ruth's Chris Steak House</h4><div class="summary">server → trainer → beverage manager → general manager</div></div>
-    </div>
-    <div class="role">
-      <div class="when">Jul 2019 – Jul 2020<br><span class="loc">Reno, NV · 1 yr 1 mo</span></div>
-      <div class="what"><h5>General Manager</h5><p class="desc">Held full P&amp;L responsibility for a Ruth's Chris Steak House — at the time, the largest publicly-traded fine-dining steakhouse chain in the US (later acquired by Darden in 2023, validating the value built into the operating model). Reno was the company's newest corporate location and the mandate was specific — bring it back up to standard. Ran the location like a regional business: local marketing partnerships with sports franchises and the chamber of commerce, regional P&amp;L reviews with corporate, and the constant balance between corporate brand standards and Reno-specific market tailoring. Full hiring, training, vendor management, and FOH ownership. COVID hit mid-tenure; the corporate downsizing that followed flattened the regional → director path I was working toward, and I returned to Denver for the independent side of the industry.</p></div>
-    </div>
-    <div class="role">
-      <div class="when">Feb 2018 – Jul 2019<br><span class="loc">Denver, CO · 1 yr 6 mos</span></div>
-      <div class="what"><h5>Beverage Manager</h5><p class="desc">Owned the beverage program end-to-end — wine list curation, cocktail menu, inventory and cost controls, supplier relationships, and bar-staff training and certification. When the long-tenured GM left to help open the Denver Tech location, stepped into running the restaurant in every functional way — schedule, floor, P&amp;L reviews — until the formal promotion to GM at Reno followed.</p></div>
-    </div>
-    <div class="role">
-      <div class="when">Jan 2014 – Feb 2018<br><span class="loc">Denver, CO · 4 yrs 2 mos</span></div>
-      <div class="what"><h5>Server / Server Trainer</h5><p class="desc">Worked nearly every FOH position the restaurant offered except bartender — Food Runner, Banquet Server, Server, Lead Server, and Server Trainer. Ran the expo (expediter) line during the highest-pressure nights and holidays — the toughest position to staff well, but the one that sets the tempo for the entire kitchen-to-floor handoff. Onboarded new hires as Server Trainer while transitioning into a management track.</p></div>
-    </div>
-  </div>
-
-  <div class="xp">
-    <div class="when"><div class="yrs">Feb 2017 – Feb 2018</div><div class="loc">1 yr 1 mo · Denver, CO</div></div>
-    <div class="what">
-      <h4>Lunch Expeditor</h4>
-      <div class="co">Guard and Grace Steak House <span class="ft">part-time</span></div>
-      <p class="desc">Ran the expo (expediter) line during high-volume lunch service at one of the highest-rated steakhouses in downtown Denver. Concurrent with the Ruth's Chris role — daytime expo at Guard and Grace, evening shifts at Ruth's Chris. Running both expo lines back-to-back was the apprenticeship that built the operational edge defining the next decade: <em>kitchen prowess from a guest-facing mindset</em> — the gap between how kitchens think and what guests actually experience, learned at full-volume service.</p>
-    </div>
-  </div>
-
-</section>
-
-<section class="section">
-  <div class="section-label">stack &amp; skills</div>
-  <dl class="skills-grid">
-    <dt>languages</dt>
-    <dd><span>Python</span><span>JavaScript</span><span>SQL</span><span>HTML/CSS</span></dd>
-    <dt>data</dt>
-    <dd><span>SQLite</span><span>Parquet</span><span>pandas</span><span>Statcast / pybaseball</span><span>OpenAI API</span></dd>
-    <dt>web</dt>
-    <dd><span>Flask</span><span>vanilla JS</span><span>Jinja templates</span><span>Render</span><span>GitHub</span></dd>
-    <dt>operations</dt>
-    <dd><span>P&amp;L management</span><span>staffing &amp; training</span><span>vendor relationships</span><span>floor leadership</span><span>beverage program design</span></dd>
-    <dt>markets</dt>
-    <dd><span>US equities</span><span>technical &amp; macro reading</span><span>trading discipline</span><span>market data infrastructure</span></dd>
+<section class="skills">
+  <h2>Skills &amp; stack</h2>
+  <dl>
+    <dt>Languages</dt>
+    <dd>Python · SQL · JavaScript · HTML/CSS</dd>
+    <dt>Data &amp; ML</dt>
+    <dd>pandas · LightGBM · scikit-learn · isotonic calibration · SQLite · Parquet · Statcast / pybaseball · OpenAI API</dd>
+    <dt>Web &amp; infra</dt>
+    <dd>Flask · REST APIs · Chart.js / Plotly · Render · GitHub · APScheduler · Windows Task Scheduler</dd>
+    <dt>Operations</dt>
+    <dd>P&amp;L management · hiring, staffing &amp; training · vendor relationships · cost controls · peak-service execution</dd>
+    <dt>Education</dt>
+    <dd>B.S. Mechanical Engineering, University of South Carolina</dd>
+    <dt>Off the clock</dt>
+    <dd>US equities on my own book since 2019 · MLB modeling — and playing: won the championship last season in Colorado's largest men's baseball league</dd>
   </dl>
 </section>
 
-
-<section class="section" id="contact">
-  <div class="section-label">contact</div>
-  <div class="contact">
-    <h3>Get in touch.</h3>
-    <p>Open to interesting problems at the intersection of markets, software, data, and the operating side of running a business. Email lands first — I read every one and usually answer the same week.</p>
-    <p style="font-family: var(--serif); font-style: italic; color: var(--ink-soft); font-size: 17px; margin-top: -4px;">If something on this page sparked a question, that's the message I'm hoping you send.</p>
-    <div class="links">
-      <a href="mailto:philalexander726@gmail.com">philalexander726@gmail.com</a>
-      <a href="https://www.linkedin.com/in/philip-alexander-89ab2297/">linkedin →</a>
-    </div>
-  </div>
-</section>
-
 <footer>
-  <div>marketphil.com</div>
-  <div>© 2026 Philip Alexander · Denver, CO</div>
+  <p class="cta"><strong>Looking for:</strong> data analytics, BI and analytics engineering, operations analytics, or ops leadership with a build mandate. Denver preferred, open to remote.</p>
+  <p>The fastest way to reach me is <a href="mailto:phil@dataphil.com">phil@dataphil.com</a> or <a href="tel:+17203606988">720-360-6988</a>. If you'd rather see the work than read about it, <a href="https://dataphil.com" target="_blank" rel="noopener">dataphil.com</a> is running right now.</p>
 </footer>
 
 </div>
-
-<!-- Terminal easter egg -->
-<div class="term-hint" id="termHint" title="Open terminal">press <kbd>/</kbd> for terminal</div>
-<div class="term" id="term" role="dialog" aria-label="Terminal">
-  <div class="bar">
-    <span class="ttl">phil@marketphil ~ %</span>
-    <span class="close" id="termClose" title="Close (Esc)">×</span>
-  </div>
-  <div class="body" id="termBody">
-    <div class="line resp"><span class="accent">marketphil</span> <span class="dim">v1.0</span> · type <span class="accent">help</span> for available commands · <kbd style="font-family:var(--mono);background:#1a2530;border:1px solid #2a3540;border-radius:2px;padding:0 4px;">Esc</kbd> to close</div>
-  </div>
-  <form class="input-row" id="termForm">
-    <span class="prompt">phil@marketphil ~ %</span>
-    <input id="termInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal input"/>
-  </form>
-</div>
-
-<script>
-(function(){
-  /* ================ INTERACTIVE BATTER CARD ================ */
-  var PLAYERS = {
-    judge: {
-      name: "Aaron Judge",
-      matchup: "vs. LHP starter · NYY @ BOS",
-      matchupLabel: "CAREER vs. LHP STARTER",
-      badges: [{text:"HR THREAT",bg:"#d6ece9",fg:"#0e5b59",x:180},{text:"ON FIRE",bg:"#fff0e0",fg:"#b3691c",x:254}],
-      radar: "0,-43.4 63.27,-20.52 37.9,52.07 -32.14,44.15 -36.63,-11.88",
-      avg: "AVG .312", ops: "OPS .985", hr: "HR 4", ab: "AB 41", k: "K% 18.2",
-      dev: {avg:42, ops:58, hr:36, k:24},
-      last7: ".348", last30: ".296", arrow: "▲", arrowColor: "#0e5b59",
-      heatPct: 82, heatLabel: "heating up", heatColor: "#b3691c"
-    },
-    arraez: {
-      name: "Luis Arráez",
-      matchup: "vs. RHP starter · SD @ LAD",
-      matchupLabel: "CAREER vs. RHP STARTER",
-      badges: [{text:"CONTACT KING",bg:"#d6ece9",fg:"#0e5b59",x:180},{text:"K SUPPRESSED",bg:"#d6ece9",fg:"#0e5b59",x:264}],
-      radar: "0,-67.2 21.31,-6.91 32.14,44.15 -37.9,52.07 -63.27,-20.52",
-      avg: "AVG .328", ops: "OPS .812", hr: "HR 1", ab: "AB 52", k: "K% 6.4",
-      dev: {avg:50, ops:30, hr:-10, k:32},
-      last7: ".375", last30: ".315", arrow: "▲", arrowColor: "#0e5b59",
-      heatPct: 88, heatLabel: "on fire", heatColor: "#b3691c"
-    },
-    trout: {
-      name: "Mike Trout",
-      matchup: "vs. LHP starter · LAA @ HOU",
-      matchupLabel: "CAREER vs. LHP STARTER",
-      badges: [{text:"HR THREAT",bg:"#d6ece9",fg:"#0e5b59",x:180},{text:"ALL-AROUND",bg:"#d6ece9",fg:"#0e5b59",x:254}],
-      radar: "0,-57.4 58.61,-19.01 38.73,53.20 -38.32,52.64 -56.61,-18.36",
-      avg: "AVG .298", ops: "OPS .965", hr: "HR 6", ab: "AB 67", k: "K% 19.5",
-      dev: {avg:14, ops:22, hr:18, k:-8},
-      last7: ".280", last30: ".305", arrow: "▼", arrowColor: "#b3691c",
-      heatPct: 48, heatLabel: "cooling", heatColor: "#6b7280"
-    },
-    acuna: {
-      name: "Ronald Acuña Jr.",
-      matchup: "vs. RHP starter · ATL @ NYM",
-      matchupLabel: "CAREER vs. RHP STARTER",
-      badges: [{text:"HR THREAT",bg:"#d6ece9",fg:"#0e5b59",x:180},{text:"HEATING UP",bg:"#fff0e0",fg:"#b3691c",x:254}],
-      radar: "0,-54.6 60.61,-19.66 38.32,52.64 -29.66,40.75 -41.29,-13.39",
-      avg: "AVG .295", ops: "OPS .932", hr: "HR 3", ab: "AB 38", k: "K% 22.1",
-      dev: {avg:20, ops:35, hr:24, k:14},
-      last7: ".333", last30: ".278", arrow: "▲", arrowColor: "#0e5b59",
-      heatPct: 75, heatLabel: "heating up", heatColor: "#b3691c"
-    }
-  };
-
-  function setText(id, val) { var el = document.getElementById(id); if (el) el.textContent = val; }
-  function setAttr(id, attr, val) { var el = document.getElementById(id); if (el) el.setAttribute(attr, val); }
-
-  function renderBatter(key) {
-    var p = PLAYERS[key]; if (!p) return;
-    setText('bcName', p.name);
-    setText('bcMatchup', p.matchup);
-    setText('bcMatchupLabel', p.matchupLabel);
-    setText('bcAvg', p.avg);
-    setText('bcOps', p.ops);
-    setText('bcHr', p.hr);
-    setText('bcAb', p.ab);
-    setText('bcK', p.k);
-    setAttr('bcRadar', 'points', p.radar);
-    // Deviation bars: positive = teal extending right from x=80; negative = orange extending left
-    function bar(id, val) {
-      var el = document.getElementById(id);
-      if (!el) return;
-      var w = Math.abs(val);
-      if (val >= 0) { el.setAttribute('x', '80'); el.setAttribute('width', String(w)); el.setAttribute('fill', '#0e5b59'); }
-      else { el.setAttribute('x', String(80 - w)); el.setAttribute('width', String(w)); el.setAttribute('fill', '#b3691c'); }
-    }
-    bar('bcDevAvg', p.dev.avg);
-    bar('bcDevOps', p.dev.ops);
-    bar('bcDevHr', p.dev.hr);
-    bar('bcDevK', p.dev.k);
-    setText('bcLast7', p.last7);
-    setText('bcLast30', p.last30);
-    setText('bcArrow', p.arrow);
-    setAttr('bcArrow', 'fill', p.arrowColor);
-    setAttr('bcHeatBar', 'width', String(Math.round(p.heatPct * 1.2)));
-    setText('bcHeatLabel', p.heatLabel);
-    setAttr('bcHeatLabel', 'fill', p.heatColor);
-    // Badges
-    var badges = document.getElementById('bcBadges');
-    if (badges) {
-      badges.innerHTML = '';
-      p.badges.forEach(function(b){
-        var w = b.text.length * 6 + 16;
-        var rect = document.createElementNS('http://www.w3.org/2000/svg','rect');
-        rect.setAttribute('x', b.x); rect.setAttribute('y', 28);
-        rect.setAttribute('width', w); rect.setAttribute('height', 16);
-        rect.setAttribute('rx', 3); rect.setAttribute('fill', b.bg);
-        badges.appendChild(rect);
-        var text = document.createElementNS('http://www.w3.org/2000/svg','text');
-        text.setAttribute('x', b.x + w/2); text.setAttribute('y', 40);
-        text.setAttribute('text-anchor','middle'); text.setAttribute('fill', b.fg);
-        text.textContent = b.text;
-        badges.appendChild(text);
-      });
-    }
-  }
-  // Initial render (Judge), badge structure
-  renderBatter('judge');
-  // Tab clicks
-  document.querySelectorAll('.batter-tabs button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('.batter-tabs button').forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      renderBatter(btn.dataset.player);
-    });
-  });
-
-  /* ================ TERMINAL EASTER EGG ================ */
-  var term = document.getElementById('term');
-  var termInput = document.getElementById('termInput');
-  var termBody = document.getElementById('termBody');
-  var termHint = document.getElementById('termHint');
-  var termClose = document.getElementById('termClose');
-  var termForm = document.getElementById('termForm');
-  var history = []; var hIdx = -1;
-
-  function openTerm() { term.classList.add('open'); setTimeout(function(){ termInput.focus(); }, 200); }
-  function closeTerm() { term.classList.remove('open'); termInput.blur(); }
-
-  termHint.addEventListener('click', openTerm);
-  termClose.addEventListener('click', closeTerm);
-  document.addEventListener('keydown', function(e){
-    var tag = (e.target.tagName || '').toLowerCase();
-    if (e.key === '/' && tag !== 'input' && tag !== 'textarea') { e.preventDefault(); openTerm(); }
-    if (e.key === 'Escape' && term.classList.contains('open')) { closeTerm(); }
-  });
-
-  function append(line, cls) {
-    var div = document.createElement('div');
-    div.className = 'line ' + (cls || '');
-    div.innerHTML = line;
-    termBody.appendChild(div);
-    termBody.scrollTop = termBody.scrollHeight;
-  }
-
-  var COMMANDS = {
-    help: function() {
-      return [
-        '<span class="accent">available commands:</span>',
-        '  whoami       — short bio',
-        '  about        — the longer story',
-        '  ls           — list projects',
-        '  cat dataphil — markets dashboard writeup',
-        '  cat mlb      — MLB engine writeup',
-        '  cat wedding  — easter egg',
-        '  experience   — career timeline',
-        '  stack        — tech stack',
-        '  trade        — animated ticker output',
-        '  contact      — how to reach me',
-        '  coffee       — ☕',
-        '  clear        — clear the terminal',
-        '  exit         — close (or hit Esc)'
-      ].join('\n');
-    },
-    whoami: function() {
-      return 'Philip Alexander — operator / trader / builder. Denver, CO.\n<span class="dim">Decade in fine dining → equities trader → independent software builder.</span>';
-    },
-    about: function() {
-      return 'I\'m the line between a CS grad and a career restaurant manager.\nTen years on fine-dining floors taught me to ship under pressure.\nNow I write software that has to be correct on Tuesday morning,\nnot just look good in a demo.';
-    },
-    ls: function() {
-      return [
-        '<span class="accent">total 3</span>',
-        'drwxr-xr-x  dataphil/    <span class="dim">markets intelligence dashboard · live</span>',
-        'drwxr-xr-x  mlb/         <span class="dim">predictive engine · 11 seasons of Statcast</span>',
-        'drwxr-xr-x  wedding/     <span class="dim">side project · because of course</span>'
-      ].join('\n');
-    },
-    'cat dataphil': function() {
-      return 'dataphil — daily markets intelligence dashboard.\nTwo reads (US tape + global setup), two schedulers,\none ⚡ Quick Refresh button. Live at <span class="accent">dataphil.com</span>.\nStack: Python, Flask, OpenAI, SQLite, Render.';
-    },
-    'cat mlb': function() {
-      return 'MLB Predictive Model v2 — baseball-truthful matchup engine.\n21-table SQLite warehouse · 7.8M Statcast pitches · 11 seasons.\nValidates against published reality:\n  Arráez surfaces lowest-K, Judge .449 xwOBA vs. LHP,\n  Stanton at #1 exit velocity. Story-not-grade matchup matrix.';
-    },
-    'cat wedding': function() {
-      return 'Yes, I built our wedding website too.\nThe Knot wanted $$, Zola wanted my data,\nso I wrote the whole thing myself in a weekend.\n<span class="dim">Sometimes the right tool is the one you write yourself.</span>';
-    },
-    experience: function() {
-      return [
-        '<span class="accent">2024 — present</span>  Independent Operator (trader · builder)',
-        '<span class="accent">2022 — 2024</span>     Co-General Manager · The Patio at Sloans',
-        '<span class="accent">2020 — 2022</span>     Opening Team / Key Hourly Supervisor · The Patio at Sloans',
-        '<span class="accent">2014 — 2020</span>     Server → Trainer → Beverage Mgr → GM · Ruth\'s Chris',
-        '<span class="accent">2017 — 2018</span>     Lunch Expeditor · Guard and Grace (concurrent)'
-      ].join('\n');
-    },
-    stack: function() {
-      return [
-        '<span class="accent">languages</span> Python · JavaScript · SQL · HTML/CSS',
-        '<span class="accent">data</span>      SQLite · Parquet · pandas · pybaseball · OpenAI API',
-        '<span class="accent">web</span>       Flask · vanilla JS · Render · GitHub',
-        '<span class="accent">ops</span>       P&L · staffing · vendor mgmt · floor leadership',
-        '<span class="accent">markets</span>   US equities · macro reading · live tape · self-funded'
-      ].join('\n');
-    },
-    trade: function() {
-      var rows = [
-        ['SPY', '521.34', '+0.42%', '#6ee7a4'],
-        ['QQQ', '448.10', '+0.61%', '#6ee7a4'],
-        ['NVDA', '142.18', '+1.84%', '#6ee7a4'],
-        ['META', '581.22', '−0.31%', '#f5b8b8'],
-        ['DXY', '104.21', '−0.18%', '#f5b8b8'],
-        ['10Y', '4.31', '+1bp', '#6ee7a4']
-      ];
-      return rows.map(function(r){
-        return '<span class="accent">' + r[0].padEnd(6) + '</span> ' + r[1].padStart(8) + '   <span style="color:' + r[3] + '">' + r[2] + '</span>';
-      }).join('\n');
-    },
-    contact: function() {
-      return [
-        '<span class="accent">email</span>     philalexander726@gmail.com',
-        '<span class="accent">linkedin</span>  linkedin.com/in/philip-alexander-89ab2297',
-        '<span class="accent">site</span>      marketphil.com'
-      ].join('\n');
-    },
-    coffee: function() {
-      return '   ( (\n    ) )\n  ........\n  |      |]\n  \\      /\n   `----\'\n<span class="dim">always.</span>';
-    },
-    clear: function() {
-      termBody.innerHTML = '<div class="line resp"><span class="accent">marketphil</span> <span class="dim">v1.0</span> · type <span class="accent">help</span> for commands</div>';
-      return null;
-    },
-    exit: function() {
-      closeTerm();
-      return null;
-    }
-  };
-
-  function run(cmd) {
-    var trimmed = cmd.trim();
-    if (!trimmed) return;
-    append('<span class="prompt">phil@marketphil ~ %</span> <span class="cmd">' + trimmed.replace(/</g,'&lt;') + '</span>');
-    var fn = COMMANDS[trimmed.toLowerCase()];
-    if (fn) {
-      var out = fn();
-      if (out !== null) append(out, 'resp');
-    } else {
-      append('<span class="warn">command not found:</span> ' + trimmed.replace(/</g,'&lt;') + '\n<span class="dim">try </span><span class="accent">help</span><span class="dim"> to see what works.</span>', 'resp');
-    }
-  }
-
-  termForm.addEventListener('submit', function(e){
-    e.preventDefault();
-    var v = termInput.value;
-    if (v.trim()) { history.unshift(v); hIdx = -1; }
-    run(v);
-    termInput.value = '';
-  });
-  termInput.addEventListener('keydown', function(e){
-    if (e.key === 'ArrowUp') {
-      e.preventDefault();
-      if (hIdx < history.length - 1) { hIdx++; termInput.value = history[hIdx]; }
-    } else if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      if (hIdx > 0) { hIdx--; termInput.value = history[hIdx]; }
-      else { hIdx = -1; termInput.value = ''; }
-    }
-  });
-})();
-</script>
-
 </body>
 </html>
-cent">help</span> for commands</div>';
-      return null;
-    },
-    exit: function() {
-      closeTerm();
-      return null;
-    }
-  };
-
-  function run(cmd) {
-    var trimmed = cmd.trim();
-    if (!trimmed) return;
-    append('<span class="prompt">phil@marketphil ~ %</span> <span class="cmd">' + trimmed.replace(/</g,'&lt;') + '</span>');
-    var fn = COMMANDS[trimmed.toLowerCase()];
-    if (fn) {
-      var out = fn();
-      if (out !== null) append(out, 'resp');
-    } else {
-      append('<span class="warn">command not found:</sp
