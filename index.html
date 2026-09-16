@@ -136,6 +136,7 @@
   <p class="place">Denver, Colorado · open to Denver-area and remote</p>
   <nav class="contact">
     <a class="primary" href="https://dataphil.com" target="_blank" rel="noopener">dataphil.com&nbsp;↗</a>
+    <a href="https://lab.dataphil.com" target="_blank" rel="noopener">lab.dataphil.com&nbsp;↗</a>
     <a href="Philip_Alexander_Resume.pdf">Résumé (PDF)</a>
     <a href="mailto:phil@dataphil.com">phil@dataphil.com</a>
     <a href="tel:+17203606988">720-360-6988</a>
@@ -158,16 +159,17 @@
       <h3><a href="https://dataphil.com" target="_blank" rel="noopener">dataphil.com&nbsp;↗</a></h3>
       <span class="badge">Live</span>
     </div>
-    <p><strong>A markets-intelligence dashboard I designed, built, and operate end to end.</strong> Two-scheduler architecture: market data refreshes every 30 minutes, a morning brief auto-generates at 07:00 ET on weekdays, and an AI pipeline transcribes and summarizes financial-news segments. One-click Quick Refresh fetches data, regenerates the brief, and reloads the UI in about five seconds — built because the manual version cost me an hour a day.</p>
-    <p class="stack">Python · Flask · SQLite · OpenAI API · Render · APScheduler · vanilla JS</p>
+    <p><strong>A markets-intelligence dashboard I designed, built, and operate end to end.</strong> Six modules run in production — market digest, analyst scorecard, sector pulse, baskets, options and global. Intraday capture runs on external cron against authenticated task endpoints rather than in-process schedulers, and a self-grading health endpoint scores every module's freshness with a watchdog that catches staleness before a reader does. The options module carries a live CBOE feed and a scenario tool; an AI pipeline transcribes and grades financial-news segments.</p>
+    <p class="stack">Python · Flask · SQLite · OpenAI API · Render · GitHub Actions · vanilla JS</p>
   </div>
 
   <div class="card">
     <div class="card-head">
       <h3>MLB Predictive Engine</h3>
-      <span class="badge">Shadow mode</span>
+      <span class="badge">Forward test closed</span>
     </div>
-    <p><strong>Calibrated prediction models for MLB, on a 21-table SQLite warehouse built from 7.8M Statcast pitches across 11 seasons.</strong> A LightGBM per-plate-appearance classifier with isotonic calibration drives hitter outcome projections; a vectorized game simulator — 175× faster than the naive version — produces per-game distributions, with game totals falling out of the same simulation at zero extra cost. It runs itself on a scheduled pipeline that stays idempotent through machine sleep and scheduler failures. Held in shadow mode pending calibration evidence: I don't ship a model that hasn't earned it.</p>
+    <p><strong>Calibrated simulation for MLB markets, on a 21-table SQLite warehouse built from 7.8M Statcast pitches across 11 seasons.</strong> A LightGBM per-plate-appearance classifier with isotonic calibration feeds a vectorized game simulator — 175× faster than the naive version — producing per-game distributions, with totals and starter workload read out of the same run. I ran a three-month pre-registered forward test, then killed the bet: re-deriving every edge with correctly weighted model and market terms took positive-EV plays from 4,093 to 127, and the blend did not beat the market out of sample. The starter-workload sub-model backtests at 3,886 starts, eight of nine outs lines passing calibration.</p>
+    <p>Method, data, figures and an interactive explorer are published at <a href="https://lab.dataphil.com" target="_blank" rel="noopener">lab.dataphil.com&nbsp;↗</a> — the negative result with its full audit trail.</p>
     <p class="stack">Python · SQLite · Parquet · LightGBM · isotonic calibration · pybaseball / Statcast</p>
   </div>
 </section>
