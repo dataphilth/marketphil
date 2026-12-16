@@ -62,6 +62,8 @@
   .card .head b{font-size:1.08rem;color:var(--ink)}
   .tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;background:var(--tint);color:var(--wine);padding:2px 8px;border-radius:999px;font-weight:700}
   .card p{margin:0 0 8px;font-size:.97rem}
+  .shot{display:block;margin:8px 0 10px;border-radius:8px;overflow:hidden;background:#111;max-width:360px}
+  .shot img{display:block;width:100%;height:auto}
   .card .stack{font-size:.82rem;color:var(--muted);margin:0}
   .dl{display:inline-block;margin:6px 0 4px;background:var(--wine);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:700;font-size:.95rem}
   .dl:hover{background:#651f15}
@@ -146,7 +148,8 @@
     <p class="lede">I left The Patio in May 2024 in good standing and traded my own equity portfolio full time under written risk limits. In April 2026 that research turned into building: a live product, a data warehouse and forecasting models, all public and checkable.</p>
 
     <div class="card">
-      <div class="head"><b><a href="https://dataphil.com">dataphil.com</a></b><span class="tag">Live</span></div>
+      <div class="head"><b><a href="https://dataphil.com">dataphil.com</a></b><span class="tag">Live · flagship</span></div>
+      <a href="https://dataphil.com" class="shot"><img src="img/dataphil.jpg" alt="The dataphil.com landing page: a dark market-pulse globe with country markers and an index ticker" width="640" height="640" loading="lazy"></a>
       <p>A markets-intelligence site I designed, built and operate: a brief published every weekday since April 2026, dashboards, a scorecard grading 9,000+ analyst price targets, and an AI pipeline that transcribes and tags financial-news segments.</p>
       <p class="stack">Python · Flask · SQLite · JavaScript · OpenAI API · Whisper</p>
     </div>
@@ -156,15 +159,25 @@
       <p class="stack">Snowflake · dbt · SQL · Python · Power BI</p>
     </div>
     <div class="card">
-      <div class="head"><b><a href="https://lab.dataphil.com">MLB shadow test</a></b><span class="tag">Published result</span></div>
+      <div class="head"><b><a href="https://lab.dataphil.com">MLB model and shadow test</a></b><span class="tag">Published result</span></div>
       <p>A simulator built on 7.8M Statcast pitches, tested on 10,928 out-of-sample predictions over 87 days against a pre-registered gate. It failed the gate and was not deployed; the write-up, explorer and notebook are public.</p>
       <p class="stack">Python · Monte Carlo simulation · calibration · <a href="https://github.com/dataphilth/dataphil-lab">code on GitHub</a></p>
     </div>
 
     <div class="card">
+      <div class="head"><b>NFL model</b><span class="tag">In progress</span></div>
+      <p>A warehouse built from public NFL data (13 dimensions, 10 fact tables, 2019 to today) with quality gates that stop the build on a bad number, plus a baseline model graded against the closing market. Over 1,801 games the baseline loses to the market (log-loss 0.6405 vs 0.6082). That is the bar every later version has to clear. Tests, a nightly rebuild and scheduled price snapshots run on GitHub Actions.</p>
+      <p class="stack">Python · SQL · Kimball warehouse · GitHub Actions · nflverse data · code private, walkthrough on request</p>
+    </div>
+    <div class="card">
       <div class="head"><b><a href="https://github.com/dataphilth/spcx-console">SPCX Range Console</a></b><span class="tag">Open source</span></div>
       <p>A daily monitor for a newly public company with no track record. Conditions that would break the bull case and the bear case are written down in advance and checked every weekday against SEC filings, on the same board, so the tool can't drift into cheerleading.</p>
       <p class="stack">Python · YAML config · SEC data · 45 tests · <a href="https://github.com/dataphilth/spcx-console">code on GitHub</a></p>
+    </div>
+    <div class="card">
+      <div class="head"><b>QuantUI</b><span class="tag">Contributor</span></div>
+      <p>Contributed code to QuantUI, a stock portfolio and market analytics app built by a small group of experienced software engineers. My pull request went through their review and was merged. The repository is private now; happy to walk through the work.</p>
+      <p class="stack">Python · Git and GitHub pull requests · code review</p>
     </div>
     <p class="lede" style="margin-top:22px"><b>What this means for a restaurant.</b> As a GM I ran on P-mix, year-over-year, P&amp;L and OpenTable reports, plus a stack of nightly recap emails. The same skills turn those into something faster:</p>
     <ul class="uses">
